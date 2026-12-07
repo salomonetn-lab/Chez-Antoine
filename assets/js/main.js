@@ -410,7 +410,7 @@ function initPhotoCarousel() {
 
   root.className = "photo-carousel";
   root.setAttribute("role", "region");
-  root.setAttribute("aria-label", "Carrousel de photos Chez Entonio");
+  root.setAttribute("aria-label", "Carrousel de photos Chez Antoine");
   root.setAttribute("aria-roledescription", "carrousel");
 
   const viewport = document.createElement("div");
@@ -661,7 +661,7 @@ function initVideos() {
     duration.textContent = videoData.duree;
     title.textContent = videoData.titre;
     orderLink.href = createWhatsAppUrl(
-      `Bonjour Chez Entonio, je souhaite commander le modèle présenté dans la vidéo « ${videoData.titre} ». Merci de me confirmer le modèle et sa disponibilité.`,
+      `Bonjour Chez Antoine, je souhaite commander le modèle présenté dans la vidéo « ${videoData.titre} ». Merci de me confirmer le modèle et sa disponibilité.`,
     );
     status.textContent = isVisible ? "Chargement de la vidéo…" : "Vidéo prête.";
 
@@ -815,7 +815,7 @@ function initWhatsAppLinks() {
       link.classList.contains("header-whatsapp") ||
       link.classList.contains("floating-whatsapp")
     ) {
-      link.setAttribute("aria-label", "Contacter Chez Entonio sur WhatsApp");
+      link.setAttribute("aria-label", "Contacter Chez Antoine sur WhatsApp");
     }
   });
 
@@ -831,8 +831,8 @@ function initWhatsAppLinks() {
   form.target = "_blank";
   form.addEventListener("submit", () => {
     const message = messageField.value.trim();
-    if (message && !/chez entonio/i.test(message)) {
-      messageField.value = `Bonjour Chez Entonio, ${message}`;
+    if (message && !/chez antoine/i.test(message)) {
+      messageField.value = `Bonjour Chez Antoine, ${message}`;
     } else {
       messageField.value = message;
     }

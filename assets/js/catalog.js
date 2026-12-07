@@ -38,7 +38,7 @@ function creerModele(id, nom, categorie, stockage, badge) {
     etat: "Neuf scellé / Quasi-neuf vérifié",
     badge,
     image: imagesParModele[id],
-    texteWhatsApp: `Bonjour Chez Entonio, je souhaite connaître la disponibilité et le prix du ${nom}.`,
+    texteWhatsApp: `Bonjour Chez Antoine, je souhaite connaître la disponibilité et le prix du ${nom}.`,
   };
 }
 
@@ -108,7 +108,7 @@ const photosModeles = [
   creerVisuelModele("iphone-16", "iPhone 16 — La nouvelle génération"),
   creerVisuelModele("iphone-16-pro", "iPhone 16 Pro — Performance Pro"),
   creerVisuelModele("iphone-16-pro-max", "iPhone 16 Pro Max — Format grand écran"),
-  creerVisuelModele("iphone-17", "iPhone 17 — À découvrir chez Entonio"),
+  creerVisuelModele("iphone-17", "iPhone 17 — À découvrir chez Antoine"),
   creerVisuelModele("iphone-17-pro", "iPhone 17 Pro — La gamme Pro"),
   creerVisuelModele("iphone-17-pro-max", "iPhone 17 Pro Max — Grand format Pro"),
   creerVisuelModele("iphone-18-pro", "iPhone 18 Pro — Modèle à confirmer"),
@@ -129,17 +129,17 @@ const siteData = {
     tel: "+2290197802423",
   },
   entreprise: {
-    nom: "Chez Entonio — iPhone Store",
+    nom: "Chez Antoine — iPhone Store",
     sousTitre: "Qualité • Performance • Élégance",
     localisations:
-      "Chez Entonio • Gbégamey (près du marché) • Étoile Rouge (à côté du carrefour)",
+      "Chez Antoine • Gbégamey (près du marché) • Étoile Rouge (à côté du carrefour)",
   },
   heroSlides: [
     {
       id: "promo-affiche",
-      titre: "Chez Entonio — Qualité, performance et élégance",
+      titre: "Chez Antoine — Qualité, performance et élégance",
       src: "assets/images/hero/promo-affiche.jpg",
-      alt: "Affiche promotionnelle Chez Entonio",
+      alt: "Affiche promotionnelle Chez Antoine",
     },
     ...photosModeles.map((photo) => ({ ...photo })),
     { ...photoArrivage },
