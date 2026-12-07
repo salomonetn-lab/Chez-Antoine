@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration indicative d'un iPhone 18</title>
+  <desc id="desc">Illustration originale d'un smartphone avec dos bleu, deux cameras et ecran visible.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="blue-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ec5ff"/>
+      <stop offset=".52" stop-color="#3979d4"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset=".48" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0f172a" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="640" height="820" rx="48" fill="url(#background)"/>
+  <circle cx="320" cy="370" r="205" fill="#fff" opacity=".22"/>
+  <g filter="url(#shadow)" transform="rotate(-8 320 410)">
+    <rect x="142" y="188" width="188" height="422" rx="38" fill="#101827"/>
+    <rect x="151" y="197" width="170" height="404" rx="31" fill="url(#blue-glass)"/>
+    <path d="M170 230c36 22 74 28 130 12v139c-50 13-91 6-130-20z" fill="#fff" opacity=".13"/>
+    <rect x="196" y="210" width="80" height="15" rx="7.5" fill="#101827"/>
+    <circle cx="237" cy="572" r="6" fill="#e2e8f0" opacity=".75"/>
+  </g>
+  <g filter="url(#shadow)" transform="rotate(8 320 410)">
+    <rect x="310" y="175" width="188" height="438" rx="38" fill="#111827"/>
+    <rect x="319" y="184" width="170" height="420" rx="31" fill="url(#blue-glass)"/>
+    <path d="M337 211c45 19 90 18 134 0v180c-41 19-89 21-134 2z" fill="#fff" opacity=".14"/>
+    <rect x="369" y="197" width="70" height="14" rx="7" fill="#101827"/>
+    <rect x="334" y="210" width="73" height="130" rx="27" fill="#dbeafe" opacity=".75"/>
+    <circle cx="354" cy="233" r="14" fill="#172554"/>
+    <circle cx="354" cy="233" r="8" fill="#60a5fa"/>
+    <circle cx="354" cy="278" r="14" fill="#172554"/>
+    <circle cx="354" cy="278" r="8" fill="#60a5fa"/>
+    <circle cx="384" cy="255" r="7" fill="#f8fafc"/>
+    <circle cx="384" cy="300" r="5" fill="#334155"/>
+    <circle cx="404" cy="575" r="6" fill="#e2e8f0" opacity=".75"/>
+  </g>
+  <text x="320" y="696" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#0f172a">iPhone 18</text>
+  <text x="320" y="735" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#475569">Illustration indicative, non officielle</text>
+</svg>
